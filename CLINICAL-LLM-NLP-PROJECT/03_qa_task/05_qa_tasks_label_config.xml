@@ -1,0 +1,15 @@
+<View>
+  <Header value="Clinical Note (Context)" />
+  <Text name="context" value="$text" />
+  
+  <Header value="Question" />
+  <Text name="question" value="$question" />
+  
+  <Header value="Select text span that answers the question" />
+  <Labels name="answer" toName="context">
+    <Label value="Answer" background="lightblue"/>
+  </Labels>
+  
+  <Header value="If no answer in the text, leave blank or comment" />
+  <Textarea name="comments" toName="context" placeholder="Comments / rationale (optional)" />
+</View>

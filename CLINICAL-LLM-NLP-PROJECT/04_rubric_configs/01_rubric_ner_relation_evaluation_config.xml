@@ -1,0 +1,43 @@
+<View>
+  <Text name="text" value="$text" />
+
+  <Labels name="ner" toName="text">
+    <Label value="Symptom" background="orange" />
+    <Label value="Diagnosis" background="red" />
+    <Label value="Test" background="blue" />
+    <Label value="Medication" background="green" />
+    <Label value="Procedure" background="purple" />
+  </Labels>
+
+  <Relations name="relation" fromName="ner" toName="ner">
+    <Relation value="treats" />
+  </Relations>
+
+  <!-- Rubric Section -->
+  <Header value="Evaluation Rubric: Please rate the annotation quality based on the following criteria:" />
+
+  <Header value="Accuracy - Correct identification of entities and relations." />
+  <Rating name="accuracy" toName="text" max="5" required="true" showNumbers="true">
+    <Choices name="accuracy_choices" toName="text">
+      <Choice value="1" hint="Poor: Incorrect identification of entities and relations." />
+      <Choice value="2" hint="Fair: Several issues in identification." />
+      <Choice value="3" hint="Good: Mostly correct with some errors." />
+      <Choice value="4" hint="Very Good: Minor mistakes only." />
+      <Choice value="5" hint="Excellent: Perfectly accurate." />
+    </Choices>
+  </Rating>
+
+  <Header value="Consistency - Annotation follows guidelines without contradictions." />
+  <Rating name="consistency" toName="text" max="5" required="true" showNumbers="true">
+    <Choices name="consistency_choices" toName="text">
+      <Choice value="1" hint="Poor: Annotations are inconsistent or contradict guidelines." />
+      <Choice value="2" hint="Fair: Some inconsistencies with rules." />
+      <Choice value="3" hint="Good: Generally consistent with minor slips." />
+      <Choice value="4" hint="Very Good: Mostly consistent." />
+      <Choice value="5" hint="Excellent: Fully consistent with annotation guidelines." />
+    </Choices>
+  </Rating>
+
+  <!-- Optional Comments Box -->
+  <Textarea name="comments" toName="text" placeholder="Comments or rationale (optional)" />
+</View>

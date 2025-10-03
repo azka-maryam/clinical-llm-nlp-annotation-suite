@@ -1,0 +1,15 @@
+<View>
+  <Labels name="ner" toName="text">
+    <Label value="Symptom" background="orange"/>
+    <Label value="Diagnosis" background="red"/>
+    <Label value="Test" background="blue"/>
+    <Label value="Medication" background="green"/>
+    <Label value="Procedure" background="purple"/>
+  </Labels>
+
+  <Relations>
+    <Relation value="treats" />
+  </Relations>
+
+  <Text name="text" value="$text"/>
+</View>

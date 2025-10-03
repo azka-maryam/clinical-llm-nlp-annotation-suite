@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Patient is a 67-year-old male presenting with a 2-day history of intermittent chest pain radiating to the left arm. Denies shortness of breath but reports mild nausea. Vitals stable. ECG shows nonspecific ST changes. Troponins negative. PMH includes hypertension and hyperlipidemia. Differential includes angina vs GERD. Plan: start on aspirin 81mg daily, schedule stress test, continue lisinopril 10mg, and initiate atorvastatin 40mg. Follow-up in cardiology next week."
+  },
+  {
+    "id": 2,
+    "text": "45-year-old female presents with worsening fatigue and blurred vision over the past month. FBS today: 186 mg/dL. HbA1c: 8.9%. Reports polyuria and nocturia. PMH significant for obesity (BMI 34). No known history of diabetes. Diagnosed with type 2 diabetes mellitus. Plan includes starting metformin 500mg BID, dietary counseling, and ophthalmology referral for retinal exam. Will follow-up in 2 weeks to monitor response and labs."
+  },
+  {
+    "id": 3,
+    "text": "73-year-old male seen for evaluation of chronic cough. Has smoked one pack/day for 40 years. Reports productive cough with yellow sputum but no fever or hemoptysis. CXR shows hyperinflation; spirometry confirms COPD (FEV1/FVC = 60%). Initiated tiotropium inhaler once daily. Encouraged smoking cessation. Pulmonology referral placed. Scheduled pulmonary function test for full assessment. Follow-up in 1 month."
+  },
+  {
+    "id": 4,
+    "text": "29-year-old female presents with acute right lower quadrant pain for 6 hours, associated with nausea and decreased appetite. Denies urinary symptoms. On exam: tenderness at McBurney’s point with rebound tenderness. WBC 13.2K. Abdominal US suggests appendicitis. Plan: NPO, IV fluids, pre-op antibiotics (ceftriaxone + metronidazole), surgical consult obtained. Prepped for laparoscopic appendectomy today."
+  },
+  {
+    "id": 5,
+    "text": "62-year-old male follow-up post-PCI done 2 weeks ago for STEMI. Patient doing well, no chest pain or SOB. Vitals WNL. On aspirin 81mg, clopidogrel 75mg, atorvastatin 80mg, metoprolol succinate 50mg. Lipids: LDL 58. Lifestyle counseling reinforced. Plan: continue dual antiplatelet therapy x12 months, refer to cardiac rehab, check labs again in 3 months. Return in 1 month."
+  },
+  {
+    "id": 6,
+    "text": "53-year-old female with known rheumatoid arthritis presents with joint stiffness lasting over an hour in the mornings, worsening over past 2 months. Exam shows swelling in MCP and PIP joints. CRP elevated at 14 mg/L. Already on hydroxychloroquine. Plan: start methotrexate 15mg weekly, folic acid 1mg daily, monitor liver enzymes monthly, and rheumatology follow-up in 6 weeks."
+  },
+  {
+    "id": 7,
+    "text": "Patient is a 38-year-old male seen for ongoing headaches for 3 weeks, worse in mornings, occasionally associated with nausea. No visual changes. Neuro exam normal. MRI brain ordered; results pending. Consider migraine vs increased ICP. Started on sumatriptan 50mg PRN. Advised to keep headache diary. Follow-up in neurology in 1 week or earlier if worsening symptoms."
+  },
+  {
+    "id": 8,
+    "text": "26-year-old female presents with dysuria and increased urinary frequency for 2 days. No fever or flank pain. UA shows positive nitrites and leukocyte esterase. Diagnosed with uncomplicated UTI. Started nitrofurantoin 100mg BID x5 days. Counselled on hydration and signs of worsening. Return if symptoms persist or worsen."
+  },
+  {
+    "id": 9,
+    "text": "59-year-old male with type 2 diabetes and hypertension presents for routine follow-up. BP: 138/84, HbA1c: 7.4%. Reports occasional dizziness. On metformin 1000mg BID, losartan 50mg. Plan: reduce losartan to 25mg, monitor BP at home, continue metformin, add statin (simvastatin 20mg), lifestyle advice provided. Labs in 3 months, return in 1 month."
+  },
+  {
+    "id": 10,
+    "text": "41-year-old male presents with sore throat, fever, and difficulty swallowing. Exam reveals enlarged erythematous tonsils with exudates. Rapid strep test positive. No cough. Diagnosed with streptococcal pharyngitis. Prescribed penicillin V 500mg TID x10 days. Advised rest, fluids, and NSAIDs as needed. Return if no improvement in 3 days."
+  },
+  {
+    "id": 11,
+    "text": "70-year-old female presents after a mechanical fall at home. No LOC. Complains of left hip pain. X-ray confirms nondisplaced femoral neck fracture. Ortho consulted. Plan: admitted for surgical fixation. Started on pain control (acetaminophen + oxycodone), DVT prophylaxis initiated, and medical clearance in progress."
+  },
+  {
+    "id": 12,
+    "text": "34-year-old male with asthma presents with increased wheezing and nocturnal symptoms. Using albuterol inhaler >4 times/day. Exam: expiratory wheezing bilaterally. PEFR decreased. Started on inhaled corticosteroid (budesonide 200mcg BID), advised to avoid triggers, updated asthma action plan provided. Follow-up in 2 weeks. Consider step-up therapy if no improvement."
+  },
+  {
+    "id": 13,
+    "text": "Patient is a 60-year-old female presenting for memory issues worsening over 6 months. Reports misplacing items and forgetting conversations. MMSE: 25/30. No focal neuro findings. MRI shows mild hippocampal atrophy. Differential includes early Alzheimer’s vs age-related cognitive decline. Plan: start donepezil 5mg daily, refer to neurology and memory clinic, labs for B12 and TSH ordered."
+  },
+  {
+    "id": 14,
+    "text": "47-year-old male with poorly controlled diabetes presents with left foot ulcer present for 2 weeks. Exam: 2 cm ulcer with purulent discharge, surrounding erythema. WBC 12.5K. Started on cephalexin 500mg QID, daily dressing changes advised. Offloading discussed. Wound care referral made. Return in 3 days for re-evaluation."
+  },
+  {
+    "id": 15,
+    "text": "55-year-old female presents for follow-up on newly diagnosed hypertension. Home BP logs: avg 148/92. No dizziness or headaches. Started on amlodipine 5mg daily last month. Tolerating well. BP in clinic today: 136/84. Encouraged to continue medication and lifestyle changes. Plan: recheck BP in 1 month, labs in 3 months."
+  }
+]

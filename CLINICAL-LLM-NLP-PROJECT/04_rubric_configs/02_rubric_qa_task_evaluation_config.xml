@@ -1,0 +1,41 @@
+<View>
+  <!-- Display the QA context -->
+  <Header value="Context:" />
+  <Text name="context" value="$context" />
+
+  <!-- Display the question -->
+  <Header value="Question:" />
+  <Text name="question" value="$question" />
+
+  <!-- Span selection for the answer -->
+  <Labels name="answer" toName="context" choice="single">
+    <Label value="Answer" background="green" />
+  </Labels>
+
+  <!-- Rubric Section Header -->
+  <Header value="Evaluation Rubric: Please evaluate the selected answer based on the following criteria:" />
+
+  <!-- Completeness -->
+  <Header value="Completeness - Does the answer cover all parts of the question?" />
+  <Choices name="completeness" toName="context" required="true" choice="single">
+    <Choice value="Yes" />
+    <Choice value="No" />
+  </Choices>
+
+  <!-- Accuracy -->
+  <Header value="Accuracy - Is the answer factually correct?" />
+  <Choices name="accuracy" toName="context" required="true" choice="single">
+    <Choice value="Yes" />
+    <Choice value="No" />
+  </Choices>
+
+  <!-- Relevance -->
+  <Header value="Relevance - Is the answer relevant to the question asked?" />
+  <Choices name="relevance" toName="context" required="true" choice="single">
+    <Choice value="Yes" />
+    <Choice value="No" />
+  </Choices>
+
+  <!-- Optional Comments -->
+  <Textarea name="comments" toName="context" placeholder="Comments or rationale (optional)" />
+</View>
