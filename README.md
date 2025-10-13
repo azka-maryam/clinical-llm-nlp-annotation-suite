@@ -49,9 +49,6 @@ CLINICAL-LLM-NLP-PROJECT/
 ├── LICENSE # Synthetic data licensing info
 └── PROJECT_DOCUMENTATION.md # Full technical documentation
 
-yaml
-Copy code
-
 ---
 
 ## Highlights
